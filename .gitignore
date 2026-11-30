@@ -23,3 +23,20 @@ yarn-debug.log*
 yarn-error.log*
 
 .env
+
+src/components01
+src/components02
+src/components03
+src/components04
+src/components05
+src/components06
+src/components07
+src/components08
+src/components09
+src/components10
+src/components11
+src/components12
+src/components13
+src/components14
+src/components15
+*.zip
