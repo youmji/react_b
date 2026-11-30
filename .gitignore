@@ -1,0 +1,42 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.env
+
+src/components01
+src/components02
+src/components03
+src/components04
+src/components05
+src/components06
+src/components07
+src/components08
+src/components09
+src/components10
+src/components11
+src/components12
+src/components13
+src/components14
+src/components15
+*.zip
